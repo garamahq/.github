@@ -16,7 +16,6 @@
   <a href="https://www.linkedin.com/company/garamahq"><img src="https://img.shields.io/badge/LinkedIn-garamahq-0A3539?style=for-the-badge&logo=linkedin&logoColor=CDB083" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/garamahq"><img src="https://img.shields.io/badge/Instagram-garamahq-0A3539?style=for-the-badge&logo=instagram&logoColor=CDB083" alt="Instagram" /></a>
   <a href="https://www.facebook.com/garamahq"><img src="https://img.shields.io/badge/Facebook-garamahq-0A3539?style=for-the-badge&logo=facebook&logoColor=CDB083" alt="Facebook" /></a>
-  <a href="https://x.com/garamahq"><img src="https://img.shields.io/badge/X-@garamahq-0A3539?style=for-the-badge&logo=x&logoColor=CDB083" alt="X" /></a>
   <a href="mailto:hello@garama.ly"><img src="https://img.shields.io/badge/Email-hello@garama.ly-0A3539?style=for-the-badge&logo=mail.ru&logoColor=CDB083" alt="Email" /></a>
   <img src="https://img.shields.io/badge/HQ-Misrata%2C%20Libya-0A3539?style=for-the-badge&logo=googlemaps&logoColor=CDB083" alt="Misrata, Libya" />
 </p>
@@ -34,9 +33,9 @@ Named after the ancient kingdom of **Garama** (*Germa*) in southern Libya, our e
 
 ---
 
-## 🚀 Flagship Platforms (Live in Production)
+## Selected products
 
-We validate our engineering principles through proprietary flagship products developed, launched, and operated in production:
+Explore the projects Garama is building for businesses in Libya.
 
 <table>
   <tr>
@@ -51,32 +50,24 @@ We validate our engineering principles through proprietary flagship products dev
         </a>
       </p>
       <ul>
-        <li><strong>Sub-second Digital QR Menus:</strong> Ultra-fast (<1.2s) catalog loading optimized for regional mobile connectivity.</li>
-        <li><strong>Kitchen Display Systems (KDS):</strong> Real-time order synchronization across kitchen preparation stations.</li>
-        <li><strong>Multi-Branch Routing:</strong> Dine-in, takeaway, and delivery coordination with LYD pricing and localized tax rules.</li>
+        <li>Guests browse digital menus and choose items on their phones.</li>
+        <li>Restaurant teams receive and prepare orders in one workflow.</li>
       </ul>
-      <p>
-        <code>TypeScript</code> · <code>Next.js</code> · <code>React</code> · <code>Node.js</code> · <code>WebSockets</code> · <code>Docker</code>
-      </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🏢 Asas ERP · نظام أساس</h3>
       <p align="center">
-        <a href="https://asas.nadbad.com"><strong>asas.nadbad.com</strong></a> · <em>Enterprise Resource Planning Platform</em>
+        <a href="https://garama.ly/work/asas"><strong>View the project</strong></a> · <em>Proposed business system</em>
       </p>
       <p align="center">
-        <a href="https://asas.nadbad.com">
+        <a href="https://garama.ly/work/asas">
           <img src="https://raw.githubusercontent.com/garamahq/.github/main/profile/assets/asas-card.webp" alt="Asas Enterprise Resource Planning" width="100%" />
         </a>
       </p>
       <ul>
-        <li><strong>Core HR & Biometrics:</strong> Hardware ingestion for attendance terminals with custom shift policies.</li>
-        <li><strong>Multi-Warehouse Inventory:</strong> Real-time stock levels, transfer manifests, and 3-way procurement matching.</li>
-        <li><strong>Sovereign Data Architecture:</strong> Modular monolith design ensuring operational data residency and strict auditability.</li>
+        <li>Manage employee records, attendance, and payroll tasks.</li>
+        <li>Track stock and coordinate inventory operations.</li>
       </ul>
-      <p>
-        <code>TypeScript</code> · <code>Next.js</code> · <code>React</code> · <code>Node.js</code> · <code>PostgreSQL</code> · <code>ACID</code>
-      </p>
     </td>
   </tr>
 </table>
@@ -85,25 +76,23 @@ We validate our engineering principles through proprietary flagship products dev
 
 ## 📦 Open Source & Developer Infrastructure
 
-We actively maintain developer tooling, server baselines, security utilities, and automation scripts:
+### Infrastructure
 
-### 🛡️ Cloud, Server & Security Frameworks
+| Repository | Description |
+| :--- | :--- |
+| [Bedrock Forge](https://github.com/garamahq/bedrock-forge) | Self-hosted infrastructure management for Bedrock and standard WordPress sites. |
+| [CloudMesh](https://github.com/garamahq/cloudmesh) | Audits Cloudflare DNS and Hetzner Cloud resources for drift and costs. |
+| [Server Foundation](https://github.com/garamahq/server-foundation) | Builds versioned Ubuntu server images with Packer and QEMU. |
 
-| Repository | Primary Tech | Description | Status |
-| :--- | :--- | :--- | :--- |
-| [**bedrock-forge**](https://github.com/garamahq/bedrock-forge) | `NestJS` `React` `Docker` | Self-hosted WordPress infrastructure management platform. Streamlines server setup, environment variables, monitoring, and backups for Bedrock-based websites. | ![Active](https://img.shields.io/badge/Status-Active-success?style=flat-square) |
-| [**cloudmesh**](https://github.com/garamahq/cloudmesh) | `TypeScript` `React` | Multi-cloud resource monitoring, alerting, and automated cost auditing system. Ensures financial compliance and visualizes infrastructure drift. | ![Active](https://img.shields.io/badge/Status-Active-success?style=flat-square) |
-| [**server-foundation**](https://github.com/garamahq/server-foundation) | `Shell` `Bash` | Hardened Linux server provisioning, baseline security rules, automated deployment routines, and system orchestration. | ![Active](https://img.shields.io/badge/Status-Active-success?style=flat-square) |
-| [**wp-secure-guard**](https://github.com/garamahq/wp-secure-guard) | `PHP` | Robust security framework for WordPress installations, enforcing rate limiting, authentication hardening, and security headers. | ![Active](https://img.shields.io/badge/Status-Active-success?style=flat-square) |
+### WordPress and developer tools
 
-### ⚙️ Developer Utilities & Acceleration
-
-| Repository | Primary Tech | Description | Status |
-| :--- | :--- | :--- | :--- |
-| [**wp-template**](https://github.com/garamahq/wp-template) | `JavaScript` `PHP` | Modern, boilerplate-free blueprint for developing high-performance WordPress themes and plugins. | ![Stable](https://img.shields.io/badge/Status-Stable-blue?style=flat-square) |
-| [**monorepo-fetcher**](https://github.com/garamahq/monorepo-fetcher) | `PHP` | Performance-oriented script to target, extract, and check out sub-modules or directories from deep monorepo structures. | ![Stable](https://img.shields.io/badge/Status-Stable-blue?style=flat-square) |
-| [**wp-i18n-translate**](https://github.com/garamahq/wp-i18n-translate) | `PHP` | Lightweight internationalization and automatic translation helper for localization workflows. | ![Stable](https://img.shields.io/badge/Status-Stable-blue?style=flat-square) |
-| [**gemeni-key-rotator**](https://github.com/garamahq/gemeni-key-rotator) | `TypeScript` | Reverse proxy and API key rotator for the Google Gemini API with automatic failover, rate-limit avoidance, and load balancing. | ![Active](https://img.shields.io/badge/Status-Active-success?style=flat-square) |
+| Repository | Description |
+| :--- | :--- |
+| [WP Secure Guard](https://github.com/garamahq/wp-secure-guard) | WordPress plugin for REST API authentication, login protection, and file integrity monitoring. |
+| [WP Template](https://github.com/garamahq/wp-template) | WordPress Bedrock starter with DDEV, Composer, and deployment tooling. |
+| [Monorepo Fetcher](https://github.com/garamahq/monorepo-fetcher) | Composer plugin for installing selected directories from Git repositories and monorepos. |
+| [WP i18n Translate](https://github.com/garamahq/wp-i18n-translate) | WordPress plugin for managing languages and translations. |
+| [Gemini Key Rotator](https://github.com/garamahq/gemeni-key-rotator) | Deno reverse proxy for the Google Gemini API with API key rotation. |
 
 ---
 
@@ -169,7 +158,6 @@ We collaborate with businesses and institutions to build enduring software and c
 * 💼 **LinkedIn:** [linkedin.com/company/garamahq](https://www.linkedin.com/company/garamahq)
 * 📸 **Instagram:** [@garamahq](https://www.instagram.com/garamahq)
 * 📘 **Facebook:** [@garamahq](https://www.facebook.com/garamahq)
-* 🐦 **X (Twitter):** [@garamahq](https://x.com/garamahq)
 * ✉️ **Inquiries:** [hello@garama.ly](mailto:hello@garama.ly)
 * 📍 **Location:** Misrata, Libya
 
